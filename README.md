@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://soundai.com/favicon.ico" width="100" height="100" alt="SoundAI Logo" />
   <h1>SoundAI Plugins for OpenClaw</h1>
   <p>The official SoundAI integration suite for the OpenClaw ecosystem.</p>
 </div>
